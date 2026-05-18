@@ -1,0 +1,13 @@
+{
+  "name": "solarshop-admin",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Professional solar products e-commerce admin dashboard.",
+  "scripts": {
+    "install:all": "npm --prefix client install && npm --prefix server install",
+    "dev": "concurrently -n API,WEB -c yellow,cyan \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "build": "npm --prefix client run build && npm --prefix server run build",
+    "start": "npm --prefix server start"
+  },
+  "devDependencies": {"concurrently":"^9.1.2"}
+}
